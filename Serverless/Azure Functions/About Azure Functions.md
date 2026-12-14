@@ -18,7 +18,7 @@ Regardless of our scaling options, sometimes our requirements might lead us in t
 * Functions should be **stateless** and **idempotent** if possible. Associate any required state information with your data. A function could process data based on that state while the function itself remains stateless.
 * A Function could encounter an exception at any time. Design your functions with the ability to continue from a previous fail point during the next execution.
 * Plan for scaling, it is important to understand how your function app responds to load and how the triggers can be configured to handle incoming events.
-* Newly built functions should be **out-of-process** (you can read more about this in our [In-process and isolated Functions chapter](./In-process-and-isolated-functions)).
+* Newly built functions should be **out-of-process** (you can read more about this in our [In-process and isolated Functions chapter](/dotnet/serverless/azure-functions/in-process-and-isolated-functions)).
 
 ### Project creation
 

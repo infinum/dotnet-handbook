@@ -1,8 +1,6 @@
 ## Pull requests
 
-Definition and basic rules of a good PR can be found [here](https://infinum.com/handbook/dotnet/team-practices/new-team-members#prs).
-	
-There could also be additional pre-defined rules that every PR needs to satisfy before getting an approval (all required reviewers have approved the PR, all comments have been resolved, etc.). On top of that, all merge conflicts (concurrent changes of the same resources) should be resolved before the merge. 
+There could be additional pre-defined rules that every PR needs to satisfy before getting an approval (all required reviewers have approved the PR, all comments have been resolved, etc.). On top of that, all merge conflicts (concurrent changes of the same resources) should be resolved before the merge. 
 
 After merging, all changes from the source branch are available in (appended to) the target branch. Its pointer changes to point to the last commit of the pull request. Now, the source branch is obsolete and can be removed.
 
@@ -22,4 +20,4 @@ Every PR should have a clear and a meaningful description of the feature it intr
 
 ### PR review
 
-Before merging a PR, it's important to do a good and thorough PR review. Guidelines can be found [here](https://infinum.com/handbook/dotnet/team-practices/mentors#pr-reviews).
+Before merging a PR, it's important to do a good and thorough PR review.
